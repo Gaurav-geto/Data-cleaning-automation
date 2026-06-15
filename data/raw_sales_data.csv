@@ -1,0 +1,17 @@
+Order_ID,Customer,City,Sales
+101,Rahul,Delhi,5000.0
+102,Priya,Mumbai,7000.0
+103,Rahul,Delhi,
+104,Amit,Pune,4500.0
+104,Amit,Pune,4500.0
+105,,Delhi,6000.0
+106,Neha,mumbai,8000.0
+107,Karan,Delhi,5200.0
+108,Anjali,Bangalore,7500.0
+109,Rohit,delhi,6500.0
+110,Sneha,MUMBAI,9000.0
+111,,Pune,5500.0
+112,Arjun,Bangalore,
+113,Riya,Delhi,4800.0
+114,Riya,Delhi,4800.0
+115,Vikas,pune,6200.0
